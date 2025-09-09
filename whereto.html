@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function myFunction() {
+                document.getElementById("demo").innerHTML = "paragraph changed.";
+            }
+        </script>
+    </head>
+    <body>
+        <h2>Demo JavaScript in Head</h2>
+        <p id="demo"> A Paragraph </p>
+        <button type="button" onclick="myFunction()"> TRY IT</button>
+        <h2>JavaScript in Body</h2>
+        <p id="demo"></p>
+        <script>
+            document.getElementById('demo').innerHTML = "My first JavaScript";
+        </script>
+        <button type="button"
+        onclick="myFunction()">TRY IT!</button>
+        <h2>Demo External JavaScript</h2>
+        <button type="button"
+        onclick="myFunction()">Try It</button>
+        <p>This example links to "myScript.js".</p>
+        <script src="myScript.js">
+
+        </script>
+
+        
+    
+    </body>
+</html>
